@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARK STUDIO | آرک استودیو یزد</title>
+  <meta name="description" content="ARK STUDIO Yazd | Content Production Studio" />
+
+  <!-- فونت فارسی + انگلیسی -->
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- آیکون‌ها -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- استایل -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ==================== هدر ==================== -->
+  <header class="header">
+    <div class="container nav-wrapper clay-card nav-clay">
+      <a href="#hero" class="brand">
+        <div class="brand-logo-wrap">
+          <img id="siteLogoImg" src="assets/images/logo.png" alt="ARK STUDIO" class="brand-logo"
+               onerror="this.style.display='none'; document.getElementById('brandFallback').style.display='flex';" />
+          <div id="brandFallback" class="brand-fallback" style="display:none;">ARK</div>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ARK STUDIO</span>
+          <span class="brand-sub" data-i18n="brandSub">آرک استودیو یزد</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" data-i18n="navHome">خانه</a>
+        <a href="#packages" data-i18n="navPackages">پکیج‌ها</a>
+        <a href="#services" data-i18n="navServices">خدمات</a>
+        <a href="#why-us" data-i18n="navWhy">چرا آرک؟</a>
+        <a href="#portfolio" data-i18n="navPortfolio">نمونه‌کارها</a>
+        <a href="#contact" data-i18n="navContact">تماس با ما</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- دکمه تغییر زبان -->
+        <button class="clay-btn clay-btn-secondary lang-btn" id="langToggle" aria-label="Change Language">
+          <i class="fa-solid fa-globe"></i>
+          <span id="langLabel">EN</span>
+        </button>
+
+        <a href="tel:09017260666" class="clay-btn clay-btn-primary phone-btn">
+          <i class="fa-solid fa-phone"></i>
+          <span dir="ltr">09017260666</span>
+        </a>
+
+        <button class="clay-btn clay-btn-icon mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== هیرو ==================== -->
+  <section class="hero section" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="clay-badge">
+          <span class="pulse-dot"></span>
+          <span data-i18n="heroBadge">CONTENT PRODUCTION STUDIO • YAZD</span>
+        </div>
+        <h1 class="hero-title" data-i18n="heroTitle">
+          شروعی قدرتمند برای <span class="text-gradient-red">دیده‌شدن برند شما</span>
+        </h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          تولید محتوای حرفه‌ای با کیفیت جهانی؛ محتوای هدفمند، خلاقانه و مناسب با الگوریتم اینستاگرام برای رشد واقعی پیج و افزایش تعامل کسب‌وکار شما.
+        </p>
+        <div class="hero-buttons">
+          <a href="#packages" class="clay-btn clay-btn-primary clay-btn-lg">
+            <i class="fa-solid fa-crown"></i>
+            <span data-i18n="heroBtn1">مشاهده پکیج‌های اقتصادی</span>
+          </a>
+          <a href="#contact" class="clay-btn clay-btn-secondary clay-btn-lg">
+            <i class="fa-brands fa-instagram"></i>
+            <span data-i18n="heroBtn2">مشاوره اختصاصی رایگان</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="clay-stat clay-card">
+            <strong data-i18n="stat1Num">+۴</strong>
+            <span data-i18n="stat1Label">جلسه فیلم‌برداری در ماه</span>
+          </div>
+          <div class="clay-stat clay-card">
+            <strong data-i18n="stat2Num">12K</strong>
+            <span data-i18n="stat2Label">شروع پکیج از تومان</span>
+          </div>
+          <div class="clay-stat clay-card">
+            <strong>100%</strong>
+            <span data-i18n="stat3Label">تعهد به کیفیت جهانی</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="clay-orbit">
+          <div class="clay-ring ring-1"></div>
+          <div class="clay-ring ring-2"></div>
+          <div class="clay-logo-stage">
+            <img id="heroLogoImg" src="assets/images/logo.png" alt="ARK Studio"
+                 onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 300%22><circle cx=%22150%22 cy=%22150%22 r=%22140%22 fill=%22%2315080c%22 stroke=%22%23ff1e42%22 stroke-width=%226%22/><text x=%2250%25%22 y=%2254%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff1e42%22 font-size=%2260%22 font-weight=%22900%22 font-family=%22Arial%22>ARK</text></svg>'" />
+          </div>
+          <div class="floating-tag tag-1 clay-card">
+            <i class="fa-solid fa-video"></i> <span data-i18n="tag1">فیلم‌برداری حرفه‌ای</span>
+          </div>
+          <div class="floating-tag tag-2 clay-card">
+            <i class="fa-solid fa-film"></i> <span data-i18n="tag2">تدوین و تیزر</span>
+          </div>
+          <div class="floating-tag tag-3 clay-card">
+            <i class="fa-solid fa-chart-line"></i> <span data-i18n="tag3">رشد واقعی پیج</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== بنر شعار ==================== -->
+  <div class="slogan-banner">
+    <div class="container">
+      <div class="clay-card slogan-card">
+        <i class="fa-solid fa-quote-right"></i>
+        <p data-i18n="sloganText">محتوای حرفه‌ای، <span>سرمایه‌گذاری هوشمندانه</span> است.</p>
+        <div class="eng-tags">CREATE • PRODUCE • GROW</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== پکیج‌ها ==================== -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="clay-badge">PRICING PLANS</span>
+        <h2 class="section-title" data-i18n="packagesTitle">پکیج‌های <span class="text-gradient-red">اقتصادی آرک استودیو</span></h2>
+        <p class="section-subtitle" data-i18n="packagesSub">انتخاب هوشمندانه بر اساس نیاز برند شما؛ همراه با مدیریت کامل پیج و مشاوره اختصاصی</p>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Normal -->
+        <div class="clay-card package-card">
+          <div class="package-badge silver">NORMAL</div>
+          <h3 class="package-name" data-i18n="pkgNormalName">پکیج اقتصادی</h3>
+          <p class="package-desc" data-i18n="pkgNormalDesc">مناسب شروع و تثبیت حضور منظم برند در اینستاگرام</p>
+          <ul class="package-features">
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgNormalF1">4 ویدیو در ماه</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgNormalF2">در 4 جلسه فیلم‌برداری</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgNormalF3">فیلم‌برداری و تدوین حرفه‌ای</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgNormalF4">طراحی کاور و تیزر</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgNormalF5">آپلود و انتشار محتوا</span></li>
+          </ul>
+          <div class="package-price">
+            <span class="price-label" data-i18n="priceLabel">قیمت نهایی پکیج</span>
+            <div class="price-value">12,000,000 <small data-i18n="currency">تومان</small></div>
+          </div>
+          <button class="clay-btn clay-btn-secondary full-width select-pkg" data-pkg="normal">
+            <span data-i18n="chooseNormal">انتخاب پکیج Normal</span>
+          </button>
+        </div>
+
+        <!-- VIP -->
+        <div class="clay-card package-card featured">
+          <div class="crown-badge"><i class="fa-solid fa-crown"></i> <span data-i18n="bestSeller">پرفروش‌ترین</span></div>
+          <div class="package-badge gold">VIP</div>
+          <h3 class="package-name" data-i18n="pkgVipName">پکیج VIP</h3>
+          <p class="package-desc" data-i18n="pkgVipDesc">تعادل عالی میان تعداد محتوا، تعامل و رشد سریع پیج</p>
+          <ul class="package-features">
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgVipF1">8 ویدیو در ماه</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgVipF2">در 4 جلسه فیلم‌برداری</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgVipF3">فیلم‌برداری و تدوین حرفه‌ای</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgVipF4">مدیریت کامل پیج و انتشار</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgVipF5">مشاوره اختصاصی برند شما</span></li>
+          </ul>
+          <div class="package-price">
+            <span class="price-label" data-i18n="priceLabel">قیمت نهایی پکیج</span>
+            <div class="price-value">21,000,000 <small data-i18n="currency">تومان</small></div>
+          </div>
+          <button class="clay-btn clay-btn-primary full-width select-pkg" data-pkg="vip">
+            <span data-i18n="chooseVip">انتخاب پکیج VIP</span>
+          </button>
+        </div>
+
+        <!-- CIP -->
+        <div class="clay-card package-card">
+          <div class="package-badge blue">CIP</div>
+          <h3 class="package-name" data-i18n="pkgCipName">پکیج CIP (اختصاصی)</h3>
+          <p class="package-desc" data-i18n="pkgCipDesc">حداکثر قدرت محتوایی برای برندهایی با هدف تسخیر بازار</p>
+          <ul class="package-features">
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgCipF1">12 ویدیو در ماه</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgCipF2">در 4 جلسه فیلم‌برداری</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgCipF3">تولید محتوای خاص و کاور اختصاصی</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgCipF4">مدیریت کامل پیج و استراتژی محتوا</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="pkgCipF5">پشتیبانی و مشاوره در تمام مراحل</span></li>
+          </ul>
+          <div class="package-price">
+            <span class="price-label" data-i18n="priceLabel">قیمت نهایی پکیج</span>
+            <div class="price-value">29,000,000 <small data-i18n="currency">تومان</small></div>
+          </div>
+          <button class="clay-btn clay-btn-secondary full-width select-pkg" data-pkg="cip">
+            <span data-i18n="chooseCip">انتخاب پکیج CIP</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== خدمات ==================== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="clay-badge">OUR SERVICES</span>
+        <h2 class="section-title" data-i18n="servicesTitle">خدمات تخصصی <span class="text-gradient-red">آرک استودیو</span></h2>
+        <p class="section-subtitle" data-i18n="servicesSub">از ایده و فیلم‌برداری تا انتشار نهایی، تمام مراحل در کنار شما هستیم</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-camera-retro"></i></div>
+          <h3 data-i18n="srv1Title">فیلم‌برداری حرفه‌ای</h3>
+          <p data-i18n="srv1Desc">ضبط تصاویر سینمایی و تبلیغاتی با تجهیزات پیشرفته و نورپردازی استاندارد در یزد.</p>
+        </div>
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-clapperboard"></i></div>
+          <h3 data-i18n="srv2Title">تدوین حرفه‌ای</h3>
+          <p data-i18n="srv2Desc">تدوین ریتمیک، اصلاح رنگ، صداگذاری و تیزرهای جذاب متناسب با هویت برند شما.</p>
+        </div>
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3 data-i18n="srv3Title">مدیریت کامل پیج</h3>
+          <p data-i18n="srv3Desc">برنامه‌ریزی تقویم محتوایی، انتشار اصولی و تعامل هدفمند با مخاطبین.</p>
+        </div>
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          <h3 data-i18n="srv4Title">آپلود و انتشار محتوا</h3>
+          <p data-i18n="srv4Desc">انتشار در بهترین زمان‌بندی ممکن مطابق با الگوریتم اینستاگرام.</p>
+        </div>
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 data-i18n="srv5Title">طراحی کاور و تیزر</h3>
+          <p data-i18n="srv5Desc">طراحی گرافیک کاورهای کلیک‌خور و تیزرهای جذاب برای جلب توجه مخاطب.</p>
+        </div>
+        <div class="clay-card service-card">
+          <div class="service-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3 data-i18n="srv6Title">مشاوره اختصاصی برند</h3>
+          <p data-i18n="srv6Desc">تحلیل رقبا و ارائه استراتژی محتوایی اختصاصی برای رشد واقعی کسب‌وکار شما.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== چرا آرک ==================== -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="clay-badge">WHY ARK STUDIO?</span>
+        <h2 class="section-title" data-i18n="whyTitle">چرا <span class="text-gradient-red">آرک استودیو</span>؟</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="clay-card feature-box">
+          <div class="feature-icon"><i class="fa-solid fa-medal"></i></div>
+          <h4 data-i18n="why1Title">کیفیت حرفه‌ای، نتایج ماندگار</h4>
+          <p data-i18n="why1Desc">استفاده از تجهیزات مدرن و تیم متخصص برای خلق تصاویری در شأن برند شما.</p>
+        </div>
+        <div class="clay-card feature-box">
+          <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h4 data-i18n="why2Title">محتوای هدفمند خلاقانه</h4>
+          <p data-i18n="why2Desc">طراحی سناریو و محتوای کاملاً منطبق با الگوریتم اینستاگرام و علایق مخاطب هدف.</p>
+        </div>
+        <div class="clay-card feature-box">
+          <div class="feature-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+          <h4 data-i18n="why3Title">تمرکز بر رشد واقعی پیج</h4>
+          <p data-i18n="why3Desc">افزایش جذب تعامل (Engagement) و تبدیل فالوور به مشتری واقعی.</p>
+        </div>
+        <div class="clay-card feature-box">
+          <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+          <h4 data-i18n="why4Title">پشتیبانی در تمام مراحل</h4>
+          <p data-i18n="why4Desc">ارتباط مستقیم و همراهی مستمر از لحظه ایده‌پردازی تا انتشار و بازخورد.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== نمونه‌کارها + مدیریت پوستر و لوگو ==================== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="clay-badge">OUR PORTFOLIO</span>
+        <h2 class="section-title" data-i18n="portfolioTitle">نمونه‌کارها و <span class="text-gradient-red">پروژه‌های برندها</span></h2>
+        <p class="section-subtitle" data-i18n="portfolioSub">بخشی از خروجی‌های استودیو در حوزه تبلیغات، ریلز و تیزرهای تجاری</p>
+      </div>
+
+      <!-- باکس آپلود سریع تصاویر (لوگو و پوستر) -->
+      <div class="clay-card upload-panel">
+        <div class="upload-info">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <div>
+            <strong data-i18n="uploadTitle">بارگذاری تصاویر واقعی (لوگو و پوستر پکیج‌ها)</strong>
+            <span data-i18n="uploadSub">تصاویر خود را از سیستم انتخاب کنید تا بلافاصله در سایت جایگزین شوند (در حافظه مرورگر ذخیره می‌شود)</span>
+          </div>
+        </div>
+        <div class="upload-buttons">
+          <label class="clay-btn clay-btn-primary">
+            <i class="fa-solid fa-image"></i>
+            <span data-i18n="btnUploadLogo">انتخاب لوگوی ARK</span>
+            <input type="file" id="logoUploadInput" accept="image/*" hidden />
+          </label>
+          <label class="clay-btn clay-btn-secondary">
+            <i class="fa-solid fa-file-image"></i>
+            <span data-i18n="btnUploadPoster">انتخاب پوستر پکیج‌ها</span>
+            <input type="file" id="posterUploadInput" accept="image/*" hidden />
+          </label>
+          <button class="clay-btn clay-btn-secondary" id="resetImagesBtn">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span data-i18n="btnResetImages">بازنشانی تصاویر</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- نمایش پوستر اصلی استودیو در گالری -->
+      <div class="clay-card poster-showcase">
+        <div class="poster-header">
+          <h3 data-i18n="posterCardTitle">پوستر رسمی پکیج‌های اقتصادی ARK STUDIO</h3>
+          <a href="https://instagram.com/ark.studio.yazd" target="_blank" rel="noopener" class="clay-btn clay-btn-primary">
+            <i class="fa-brands fa-instagram"></i>
+            <span data-i18n="posterCardBtn">مشاهده در اینستاگرام</span>
+          </a>
+        </div>
+        <div class="poster-frame">
+          <img id="mainPosterImg" src="assets/images/poster.jpg" alt="ARK STUDIO Packages Poster"
+               onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 1000%22><rect width=%22800%22 height=%221000%22 fill=%22%2314080c%22/><text x=%22400%22 y=%22480%22 text-anchor=%22middle%22 fill=%22%23ff1e42%22 font-size=%2236%22 font-weight=%22bold%22 font-family=%22Arial%22>ARK STUDIO POSTER</text><text x=%22400%22 y=%22540%22 text-anchor=%22middle%22 fill=%22%23aaa%22 font-size=%2222%22 font-family=%22Arial%22>Click Upload Poster Above</text></svg>'" />
+        </div>
+      </div>
+
+      <div class="portfolio-grid" style="margin-top:28px;">
+        <div class="clay-card portfolio-item">
+          <div class="portfolio-thumb">
+            <img class="poster-clone" src="assets/images/poster.jpg" alt="نمونه کار تبلیغاتی" />
+            <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+          </div>
+          <div class="portfolio-info">
+            <h4 data-i18n="port1Title">تیزر تبلیغاتی برند تجاری</h4>
+            <span data-i18n="port1Sub">فیلم‌برداری • تدوین • کاور اختصاصی</span>
+          </div>
+        </div>
+
+        <div class="clay-card portfolio-item">
+          <div class="portfolio-thumb">
+            <img id="siteLogoClone" src="assets/images/logo.png" alt="نمونه کار ریلز" />
+            <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+          </div>
+          <div class="portfolio-info">
+            <h4 data-i18n="port2Title">پکیج محتوایی اینستاگرام</h4>
+            <span data-i18n="port2Sub">مدیریت پیج • تولید 8 ویدیو ماهانه</span>
+          </div>
+        </div>
+
+        <div class="clay-card portfolio-item">
+          <div class="portfolio-thumb">
+            <img class="poster-clone" src="assets/images/poster.jpg" alt="نمونه کار تیزر" />
+            <span class="play-btn"><i class="fa-solid fa-play"></i></span>
+          </div>
+          <div class="portfolio-info">
+            <h4 data-i18n="port3Title">کمپین محتوایی رشد پیج</h4>
+            <span data-i18n="port3Sub">مشاوره برند • استراتژی الگوریتم</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== تماس ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper clay-card">
+        <div class="contact-info">
+          <span class="clay-badge">CONTACT US</span>
+          <h2 data-i18n="contactTitle">همراه رشد برند شما هستیم</h2>
+          <p data-i18n="contactDesc">برای دریافت مشاوره اختصاصی و رزرو نوبت فیلم‌برداری در یزد، از طریق راه‌های زیر با ما در ارتباط باشید.</p>
+
+          <div class="contact-list">
+            <a href="tel:09017260666" class="contact-item clay-card">
+              <div class="c-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div>
+                <span data-i18n="contactPhoneLabel">شماره تماس مستقیم</span>
+                <strong dir="ltr">0901 726 0666</strong>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/ark.studio.yazd" target="_blank" rel="noopener" class="contact-item clay-card">
+              <div class="c-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div>
+                <span data-i18n="contactInstaLabel">صفحه اینستاگرام</span>
+                <strong dir="ltr">@ark.studio.yazd</strong>
+              </div>
+            </a>
+
+            <div class="contact-item clay-card">
+              <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span data-i18n="contactAddrLabel">آدرس استودیو</span>
+                <strong data-i18n="contactAddrValue">بلوار دانشگاه، بعد از چهار راه پژوهش، کوچه قانون، نبش شفا</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="consultForm">
+          <h3 data-i18n="formTitle">درخواست مشاوره سریع</h3>
+          <div class="form-group">
+            <label data-i18n="formNameLabel">نام و نام خانوادگی</label>
+            <input type="text" id="clientName" class="clay-input" data-i18n-placeholder="formNamePlaceholder" placeholder="مثلاً: علی محمدی" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="formPhoneLabel">شماره تماس</label>
+            <input type="tel" id="clientPhone" class="clay-input" placeholder="09123456789" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="formPkgLabel">پکیج مورد نظر</label>
+            <select id="clientPkg" class="clay-input">
+              <option value="normal">Normal - 12,000,000</option>
+              <option value="vip">VIP - 21,000,000</option>
+              <option value="cip">CIP - 29,000,000</option>
+              <option value="consult">Consultation / مشاوره</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="formMsgLabel">توضیحات برند / کسب‌وکار</label>
+            <textarea id="clientMsg" rows="3" class="clay-input" data-i18n-placeholder="formMsgPlaceholder" placeholder="کمی درباره کسب‌وکار و هدف خود بنویسید..."></textarea>
+          </div>
+          <button type="submit" class="clay-btn clay-btn-primary full-width clay-btn-lg">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span data-i18n="formSubmit">ارسال درخواست از طریق واتساپ / تماس</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>ARK STUDIO</strong>
+        <span data-i18n="footerSub">آرک استودیو یزد | تولید محتوای حرفه‌ای با کیفیت جهانی</span>
+      </div>
+      <div class="footer-copy">
+        © <span id="year"></span> ARK STUDIO.
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:09017260666" class="floating-cta clay-btn clay-btn-primary" title="Call">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
