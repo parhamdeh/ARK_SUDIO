@@ -405,29 +405,156 @@ html[dir="ltr"] .slogan-card { border-right: none; border-left: 5px solid var(--
   z-index: 900; font-size: 1.2rem;
 }
 
+/* ============================================================
+   Mobile UX Upgrade - Horizontal Scroll Cards (Clay Carousel)
+   ============================================================ */
+
 @media (max-width: 1024px) {
-  .hero-grid, .contact-wrapper { grid-template-columns: 1fr; }
-  .hero-visual { order: -1; }
-  .packages-grid, .services-grid, .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
-  .features-grid { grid-template-columns: repeat(2, 1fr); }
-  .package-card.featured { transform: none; }
+  .hero-grid,
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .package-card.featured {
+    transform: none;
+  }
 }
 
 @media (max-width: 768px) {
+  /* --- نویگیشن موبایل --- */
   .nav-links {
-    position: fixed; top: 86px; right: 4%; left: 4%;
-    background: #18090e; border-radius: var(--radius-lg); padding: 20px;
-    flex-direction: column; box-shadow: var(--clay-shadow-hover);
+    position: fixed;
+    top: 86px;
+    right: 4%;
+    left: 4%;
+    background: #18090e;
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    flex-direction: column;
+    box-shadow: var(--clay-shadow-hover);
+    border: 1px solid rgba(255, 30, 66, 0.25);
     display: none;
   }
-  .nav-links.open { display: flex; }
-  .mobile-toggle { display: inline-flex; }
-  .phone-btn span { display: none; }
-  .packages-grid, .services-grid, .portfolio-grid, .features-grid { grid-template-columns: 1fr; }
-  .hero-stats { grid-template-columns: 1fr; }
-  .clay-orbit { width: 280px; height: 280px; }
-  .ring-1 { width: 250px; height: 250px; }
-  .ring-2 { width: 200px; height: 200px; }
-  .clay-logo-stage { width: 165px; height: 165px; }
-  .contact-wrapper { padding: 24px; }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .nav-actions .phone-btn span {
+    display: none;
+  }
+
+  /* --- تبدیل گریدها به اسکرول افقی با Snap --- */
+  .packages-grid,
+  .services-grid,
+  .portfolio-grid,
+  .features-grid {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 16px;
+    padding: 8px 4px 22px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .packages-grid::-webkit-scrollbar,
+  .services-grid::-webkit-scrollbar,
+  .portfolio-grid::-webkit-scrollbar,
+  .features-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ابعاد کارت‌ها در حالت افقی */
+  .package-card {
+    flex: 0 0 85%;
+    min-width: 280px;
+    max-width: 340px;
+    scroll-snap-align: center;
+    padding: 28px 20px;
+  }
+
+  .service-card {
+    flex: 0 0 78%;
+    min-width: 250px;
+    max-width: 310px;
+    scroll-snap-align: center;
+  }
+
+  .feature-box {
+    flex: 0 0 72%;
+    min-width: 230px;
+    max-width: 290px;
+    scroll-snap-align: center;
+  }
+
+  .portfolio-item {
+    flex: 0 0 82%;
+    min-width: 260px;
+    max-width: 330px;
+    scroll-snap-align: center;
+  }
+
+  /* هیرو و آمار */
+  .hero-stats {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .hero-stats::-webkit-scrollbar {
+    display: none;
+  }
+
+  .clay-stat {
+    flex: 0 0 68%;
+    min-width: 180px;
+    scroll-snap-align: center;
+  }
+
+  .clay-orbit {
+    width: 280px;
+    height: 280px;
+  }
+
+  .ring-1 {
+    width: 250px;
+    height: 250px;
+  }
+
+  .ring-2 {
+    width: 200px;
+    height: 200px;
+  }
+
+  .clay-logo-stage {
+    width: 165px;
+    height: 165px;
+  }
+
+  .contact-wrapper {
+    padding: 24px;
+  }
+
+  /* راهنمای اسکرول افقی (اختیاری) */
+  .packages-grid::after,
+  .services-grid::after,
+  .portfolio-grid::after,
+  .features-grid::after {
+    content: "";
+    flex: 0 0 1px;
+  }
 }
